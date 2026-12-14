@@ -234,6 +234,10 @@ The live service's only dependency is `httpx` (plus optional `python-dotenv`). E
 - The news × odds chart shows a **temporal relationship, not a causal conclusion.**
 - Nothing here is investment advice.
 
+## Partner
+
+Listed as a Featured Partner by [CLOB Radar](https://clobradar.com) — Polymarket CLOB liquidity and order-book telemetry.
+
 ## License
 
 MIT © Yixuan
